@@ -1,14 +1,14 @@
 import prismaClient from '../../prisma';
 import { hash } from 'bcryptjs';
 
-interface UserRequest {
+interface IUserCreate {
   name: string;
   email: string;
   password: string;
 }
 
 class CreateUserService{
-  async execute({ name, email, password }: UserRequest) {
+  async execute({ name, email, password }: IUserCreate) {
     // Validar se o email foi enviado
     if(!email) throw new Error("Email incorrect");
     // Verificar se o email já existe no banco
@@ -16,7 +16,7 @@ class CreateUserService{
       where: {
         email: email
       }
-    })
+    });
 
     if(userAlreadyExists) throw new Error("User already exists");
 
@@ -34,7 +34,7 @@ class CreateUserService{
         name: true,
         email: true
       }
-    })
+    });
     return user;
   }
 }
