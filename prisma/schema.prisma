@@ -31,6 +31,7 @@ model Property {
   type String
   purpose String
   street String
+  street_number String
   neighborhood String
   complement String?
   city String
@@ -40,7 +41,7 @@ model Property {
   price Int
   description String
   banner String
-  status Boolean
+  status Boolean @default(true)
   created_at DateTime? @default(now())
   updated_at DateTime? @default(now())
 
