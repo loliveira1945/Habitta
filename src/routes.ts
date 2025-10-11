@@ -13,7 +13,7 @@ const router = Router();
 
 router.post('/user', new CreateUserController().handle);
 router.post('/auth', new AuthUserController().handle);
-router.post('/me', isAuthenticated, new DetailUserController().handle);
+router.get('/me', isAuthenticated, new DetailUserController().handle);
 
 router.post('/property', isAuthenticated, new CreatePropertyController().handle);
 router.get('/properties', new ListPropertiesController().handle);
