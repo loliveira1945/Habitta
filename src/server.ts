@@ -11,7 +11,7 @@ app.use(fileUpload({
   limits: { fileSize: 50 * 1024 * 1024 } //Máximo de 50mb
 }))
 
-app.use(router);
+app.use("/", router);
 
 app.use((err: Error, req: Request, res: Response, next: NextFunction) => {
   if (err instanceof Error) return res.status(400).json({ error: err.message });

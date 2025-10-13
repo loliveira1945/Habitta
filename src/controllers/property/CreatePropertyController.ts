@@ -1,6 +1,6 @@
 import { Request, Response } from "express";
 import { CreatePropertyService } from '../../services/property/CreatePropertyService';
-import { UploadedFile } from "express-fileupload";
+import { UploadedFile } from 'express-fileupload';
 import { v2 as cloudinary, UploadApiResponse } from "cloudinary";
 
 cloudinary.config({
