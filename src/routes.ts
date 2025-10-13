@@ -8,6 +8,7 @@ import { isAuthenticated } from './middlewares/isAuthenticated';
 
 import { CreatePropertyController } from './controllers/property/CreatePropertyController';
 import { ListPropertiesController } from './controllers/property/ListPropertiesController';
+import { DetailPropertyController } from './controllers/property/DetailPropertyController';
 
 const router = Router();
 
@@ -17,5 +18,6 @@ router.get('/me', isAuthenticated, new DetailUserController().handle);
 
 router.post('/property', isAuthenticated, new CreatePropertyController().handle);
 router.get('/properties', new ListPropertiesController().handle);
+router.get('/property/:id', new DetailPropertyController().handle);
 
 export { router };
