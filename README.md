@@ -11,9 +11,9 @@ Habitta é uma aplicação web voltada para o gerenciamento e visualização de 
 - [Repositório Backend](https://github.com/loliveira1945/Habitta-API)
 
 ### 🧰 Tecnologias Utilizadas
-- **Frontend:** React.js, Vite, TailwindCSS  
-- **Backend:** Node.js, Express, MongoDB  
-- **Hospedagem:** Vercel (Frontend), Railway (Backend)
+- **Frontend:** React.js, Next.js, Typescript e TailwindCSS  
+- **Backend:** Node.js, Express, PostgreSQL e Typescript
+- **Hosting:** Vercel (Frontend e Backend)
 
 ### ✅ Funcionalidades
 - Cadastro e visualização de empreendimentos
@@ -34,9 +34,9 @@ Habitta es una aplicación web diseñada para la gestión y visualización de de
 - [Repositorio Backend](https://github.com/loliveira1945/Habitta-API)
 
 ### 🧰 Tecnologías Utilizadas
-- **Frontend:** React.js, Vite, TailwindCSS  
-- **Backend:** Node.js, Express, MongoDB  
-- **Hosting:** Vercel (Frontend), Railway (Backend)
+- **Frontend:** React.js, Next.js, Typescript y TailwindCSS  
+- **Backend:** Node.js, Express, PostgreSQL y Typescript
+- **Hosting:** Vercel (Frontend y Backend)
 
 ### ✅ Funcionalidades
 - Registro y visualización de desarrollos
@@ -57,9 +57,9 @@ Habitta is a web application designed for managing and visualizing real estate d
 - [Backend Repository](https://github.com/loliveira1945/Habitta-API)
 
 ### 🧰 Technologies Used
-- **Frontend:** React.js, Vite, TailwindCSS  
-- **Backend:** Node.js, Express, MongoDB  
-- **Hosting:** Vercel (Frontend), Railway (Backend)
+- **Frontend:** React.js, Next.js, Typescript and TailwindCSS  
+- **Backend:** Node.js, Express, PostgreSQL and Typescript
+- **Hosting:** Vercel (Frontend and Backend)
 
 ### ✅ Features
 - Register and view real estate developments
